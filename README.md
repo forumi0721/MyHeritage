@@ -36,7 +36,7 @@
 
 1. 저장소에서 프로젝트를 클론합니다.
 ```bash
-git clone https://github.com/forumi0721/MyHeritage.git
+git clone https://github.com/forumi0721/MyHeritage-Android.git
 ```
 2. Android Studio (최신 버전 권장)에서 프로젝트를 엽니다.
 3. 안드로이드 기기 또는 에뮬레이터를 연결하고 앱을 빌드 및 실행합니다.

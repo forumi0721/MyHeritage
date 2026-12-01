@@ -49,7 +49,7 @@ import java.net.URL
 import java.util.Locale
 
 object AppUpdater {
-    const val DEFAULT_GITHUB_REPO = "forumi0721/MyHeritage"
+    const val DEFAULT_GITHUB_REPO = "forumi0721/MyHeritage-Android"
 
     data class ReleaseInfo(
         val tagName: String,
